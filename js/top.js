@@ -1,0 +1,144 @@
+$(document).ready(function () {
+  "use strict";
+  mvheight();
+  Splitting();
+  loading();
+
+  /* loading */
+  setTimeout(function () {
+    $('body').addClass('loaded');
+  }, 100);
+});
+
+function mvheight() {
+  var setVhCustomVar = function () {
+    var vh = window.innerHeight * 0.01;
+    document.documentElement.style.setProperty("--vh", vh + "px");
+  };
+  setVhCustomVar();
+  window.addEventListener(
+    "load",
+    function () {
+      setVhCustomVar();
+    },
+    false
+  );
+  window.addEventListener(
+    "orientationchange",
+    function () {
+      setTimeout(function () {
+        setVhCustomVar();
+      }, 400);
+    },
+    false
+  );
+}
+
+window.onload = function () {
+  topSlider();
+  horizontal();
+};
+
+function horizontal() {
+  ScrollTrigger.matchMedia({
+    "(min-width: 769px)": function () {
+      gsap.registerPlugin(ScrollTrigger);
+      let sections = gsap.utils.toArray(".intro_item");
+      var scrollTween = gsap.to(sections, {
+        xPercent: -100 * (sections.length - 1),
+        ease: "none",
+        scrollTrigger: {
+          trigger: ".js_horizontal",
+          pin: true,
+          scrub: 1,
+          end: () =>
+            "+=" + document.querySelector(".js_horizontal").offsetWidth,
+          invalidateOnRefresh: true,
+          anticipatePin: 1,
+        },
+      });
+    },
+  });
+}
+
+function topSlider() {
+  let sketch = new Sketch({
+    debug: true,
+    uniforms: {
+      intensity: { value: 2, type: "f", min: 0, max: 3 },
+    },
+    fragment: `
+      uniform float time;
+      uniform float progress;
+      uniform float intensity;
+      uniform float width;
+      uniform float scaleX;
+      uniform float scaleY;
+      uniform float transition;
+      uniform float radius;
+      uniform float swipe;
+      uniform sampler2D texture1;
+      uniform sampler2D texture2;
+      uniform sampler2D displacement;
+      uniform vec4 resolution;
+      varying vec2 vUv;
+      mat2 getRotM(float angle) {
+          float s = sin(angle);
+          float c = cos(angle);
+          return mat2(c, -s, s, c);
+      }
+      const float PI = 3.1415;
+      const float angle1 = PI *0.25;
+      const float angle2 = -PI *0.75;
+  
+  
+      void main()	{
+        vec2 newUV = (vUv - vec2(0.5))*resolution.zw + vec2(0.5);
+  
+        vec4 disp = texture2D(displacement, newUV);
+        vec2 dispVec = vec2(disp.r, disp.g);
+  
+        vec2 distortedPosition1 = newUV + getRotM(angle1) * dispVec * intensity * progress;
+        vec4 t1 = texture2D(texture1, distortedPosition1);
+  
+        vec2 distortedPosition2 = newUV + getRotM(angle2) * dispVec * intensity * (1.0 - progress);
+        vec4 t2 = texture2D(texture2, distortedPosition2);
+  
+        gl_FragColor = mix(t1, t2, progress);
+  
+      }
+  
+    `,
+  });
+}
+
+function loading() {
+  function getCookieArray() {
+    var arr = new Array();
+    if (document.cookie != "") {
+      var tmp = document.cookie.split("; ");
+      for (var i = 0; i < tmp.length; i++) {
+        var data = tmp[i].split("=");
+        arr[data[0]] = decodeURIComponent(data[1]);
+      }
+    }
+    return arr;
+  }
+
+  if (getCookieArray()["loading"] != "1") {
+    document.cookie = "loading=1;path=/";
+    $("#loading").addClass("active");
+
+    setTimeout(() => {
+      $("#loading .loading_txt").addClass("start");
+    }, 500);
+  
+    setTimeout(() => {
+      $("#loading").fadeOut(1500);
+    }, 2500);
+
+  } else {
+    $("#loading").css("display", "none");
+  }
+}
+

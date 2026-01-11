@@ -1,0 +1,1 @@
+<?php //Footerに入れるcss,jsの記述エリア　

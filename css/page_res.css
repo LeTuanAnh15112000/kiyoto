@@ -1,0 +1,1761 @@
+@media screen and (max-width: 1500px) {}
+
+@media screen and (max-width: 1150px) {}
+
+@media screen and (min-width: 1025px) {
+
+    /*----- p_faq -----*/
+    .pages #faq_info .accordion_heading:hover {
+        background: var(--yellow-color);
+        color: var(--white-color);
+    }
+
+    .pages #faq_info .faq_navigation_item a:hover {
+        color: var(--yellow-color);
+    }
+
+    .pages #faq_info .faq_navigation_item a:hover i svg .cls-1 {
+        stroke: var(--yellow-color);
+    }
+
+    .pages #faq_info .faq_navigation_item a:hover::after {
+        width: 100%;
+    }
+
+    /*----- p_contact -----*/
+    .pages #contact_box .btn_submit:hover span {
+        color: var(--white-color);
+        border: 1px solid rgba(223, 190, 106, 0);
+        background-position: 99% 50%;
+    }
+
+    /*----- p_reservation -----*/
+    .pages #form_reservation .calendar-popup table .day:hover {
+        opacity: 0.7;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+
+    /*----- header -----*/
+    .pages #header {
+        padding-left: 3%;
+    }
+
+    .pages #header h1.logo {
+        margin-top: 3%;
+    }
+
+    .pages h3.pages_mainttl {
+        font-size: 24px;
+    }
+
+    .pages h3.pages_mainttl span {
+        margin-top: 8px;
+    }
+
+    /*----- p_mainvisual -----*/
+    #p_mainvisual {
+        padding-top: 0;
+    }
+
+    #p_mainvisual h2 {
+        font-size: 22px;
+        letter-spacing: 0.5em;
+    }
+
+    #p_mainvisual h2::before {
+        font-size: 16px;
+        top: -15px;
+    }
+
+    /*----- p_faq -----*/
+    .pages #faq_info {
+        padding: 45px 0 55px;
+    }
+
+    .pages #faq_info .faq_navigation {
+        margin-bottom: 40px;
+    }
+
+    .pages #faq_info .faq_block {
+        margin-bottom: 55px;
+    }
+
+    .pages #faq_info .faq_title {
+        font-size: 20px;
+        padding-left: 15px;
+        line-height: 1.5;
+        margin-bottom: 30px;
+    }
+
+    .pages #faq_info .faq_title::before {
+        width: 3px;
+    }
+
+    .pages #faq_info .accordion_heading {
+        font-size: 16px;
+        padding: 10px 16px;
+        line-height: 1.6;
+    }
+
+    .pages #faq_info .accordion_heading h4 {
+        width: calc(100% - 24px);
+    }
+
+    .pages #faq_info .accordion_heading .accordion_q {
+        font-size: 20px;
+        margin-right: 10px;
+    }
+
+    .pages #faq_info .accordion_heading .icon {
+        margin-left: 12px;
+    }
+
+    .pages #faq_info .accordion_desc {
+        padding: 30px 16px;
+        line-height: 1.8;
+    }
+
+    /*----- p_privacy -----*/
+    .pages #privacy_info {
+        padding: 45px 0 55px;
+    }
+
+    .pages #privacy_info .privacy_info_content p {
+        font-size: 14px;
+    }
+
+    .pages #privacy_info .privacy_info_content p:not(:last-child) {
+        margin-bottom: 25px;
+    }
+
+    /*----- p_contact -----*/
+    .pages .p_contact #p_mainvisual h2 {
+        font-size: 26px;
+    }
+
+    .pages #contact_info {
+        padding: 45px 0;
+    }
+
+    .pages #contact_info .contact_txt {
+        font-size: 14px;
+    }
+
+    .pages #contact_info .contact_phone a {
+        font-size: 32px;
+        margin-bottom: 8px;
+    }
+
+    .pages #contact_box {
+        padding-bottom: 55px;
+    }
+
+    .pages #contact_box #field-checkbox .wpcf7-list-item {
+        margin-bottom: 15px;
+    }
+
+    .pages #contact_box table.tb_contact {
+        margin-bottom: 60px;
+    }
+
+    .pages #contact_box .accept_box {
+        margin-bottom: 55px;
+    }
+
+    .pages #contact_box table.tb_contact th {
+        font-size: 14px;
+    }
+
+    .pages #contact_box .accept_box label {
+        font-size: 13px;
+    }
+
+    .pages #contact_box .accept_box label::before {
+        width: 30px;
+        height: 30px;
+        top: -3px;
+    }
+
+    .pages #contact_box .accept_box label::after {
+        width: 20px;
+        height: 19px;
+        top: 3px;
+        left: 5px;
+    }
+
+    .pages #contact_box .accept_box .wpcf7-list-item {
+        padding-left: 34px;
+    }
+
+    .pages #contact_box #contact_form .accept_box label .required {
+        font-size: 11px;
+        margin-left: 8px;
+    }
+
+/*
+    .pages #contact_box #light_box .modal {
+        padding: 50px 5% 45px;
+    }
+
+    .pages #contact_box #light_box .modal h4 {
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+    .pages #contact_box #light_box .modal .ico-close {
+        margin-top: 25px;
+    }
+*/
+
+    /*----- p_reservation -----*/
+    .pages #reservation_info {
+        padding: 45px 0 55px;
+    }
+
+    .pages #reservation_info .reservation_info_txt {
+        font-size: 16px;
+        line-height: 2.375;
+    }
+
+    .pages .reservation_form {
+        margin-bottom: 70px;
+    }
+
+    .pages .reservation_form .form_reservation_group {
+        margin-bottom: 55px;
+    }
+
+    .pages .reservation_form .form_reservation_block {
+        font-size: 16px;
+        margin-bottom: 50px !important;
+    }
+
+    .pages .reservation_form .form_reservation_block:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    .pages .reservation_form .checkbox {
+        font-size: 14px;
+    }
+
+    .pages .reservation_form .form_reservation_number {
+        max-width: 315px;
+    }
+
+    .pages .reservation_form .txt {
+        margin-bottom: 15px;
+    }
+
+    .pages .reservation_form .number_group {
+        padding-right: 0;
+    }
+
+    .pages .reservation_form .input_custom {
+        padding: 5px 10px;
+    }
+
+    .pages .reservation_form select.input_custom {
+        padding-left: 20px;
+    }
+
+    .pages .reservation_form .form_reservation_check .checkmark {
+        top: 5px;
+    }
+
+    .pages .reservation_form .price_group_block .to {
+        font-size: 24px;
+        margin: 0 8px;
+    }
+
+    .pages #reservation_info .reservation_connect_item {
+        margin-bottom: 50px;
+    }
+
+    .pages #reservation_info .reservation_connect_tlt {
+        font-size: 20px;
+        padding-left: 20px;
+        margin-bottom: 30px;
+    }
+
+    .pages #reservation_info .reservation_connect_item.tel .reservation_connect_tlt {
+        margin-bottom: 30px;
+    }
+
+    .pages #reservation_info .reservation_connect_tlt::before {
+        width: 2px;
+    }
+
+    .pages #reservation_info .reservation_connect_tel {
+        font-size: 14px;
+    }
+
+    .pages #reservation_info .reservation_connect_tel a {
+        font-size: 32px;
+        margin-left: 10px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .pages .image_r,
+    .pages .image_l {
+        float: none;
+        text-align: center;
+        margin: 0 0 20px;
+    }
+
+    /*topic path*/
+    .pages #topic_path {
+        margin: 0 0 35px;
+    }
+
+    .pages #topic_path ul {
+        padding: 25px 0 0;
+    }
+
+    /*-----table-----*/
+    .pages table th,
+    .pages table td {
+        padding: 15px 10px;
+    }
+
+    .pages table th {
+        font-weight: 500;
+    }
+
+    /*-----table scroll------*/
+    .pages .tb_scroll {
+        overflow: scroll;
+        margin-bottom: 10px;
+    }
+
+    .pages .tb_scroll > table {
+        width: 800px;
+        border: 2px solid #118abf;
+    }
+
+    .pages #content .txt_note {
+        display: block;
+        font-size: 12px;
+        color: #afafaf;
+        margin-bottom: 8px;
+    }
+
+    /*-----table block-----*/
+    .pages #content table.tb_block tr th,
+    .pages #content table.tb_block tr td {
+        display: block !important;
+        width: 100% !important;
+    }
+
+    .pages table.tb_block tr th {
+        border-bottom: 0;
+        padding-bottom: 0;
+    }
+
+    .pages table.tb_block tr:first-child td {
+        border-top: 0;
+    }
+
+    /*tb_cal*/
+    .pages .tb_cal th {
+        line-height: 1.3;
+    }
+
+    .pages .tb_cal td {
+        font-size: 15px;
+    }
+
+    /*-----p_mainvisual-----*/
+    #p_mainvisual h2 {
+        letter-spacing: 0.2em;
+    }
+
+    /*-----p_contact-----*/
+    .pages #contact_box table.tb_contact th,
+    .pages #contact_box table.tb_contact td {
+        padding: 15px 10px !important;
+    }
+
+    .pages #contact_box table.tb_contact th {
+        padding-bottom: 0 !important;
+    }
+
+    .pages #contact_box .input_custom {
+        height: 50px;
+    }
+
+    .pages #contact_box .txt_custom {
+        height: 220px;
+    }
+
+    .pages #contact_box table.tb_contact .op_calendar i {
+        top: 15px;
+    }
+
+    /*-----p_reservation-----*/
+    .pages #reservation_info {
+        padding-bottom: 15px;
+    }
+
+    .pages .reservation_form {
+        width: 100%;
+        max-width: 580px;
+        margin: 0 auto 70px;
+    }
+
+    .pages .reservation_form .form_reservation_block {
+        flex-direction: column;
+    }
+
+    .pages .reservation_form .form_reservation_date {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+
+    .pages .reservation_form .form_reservation_date .icon {
+        right: 15px;
+        bottom: 12px;
+        width: 25px;
+        height: 27px;
+    }
+
+    .pages .reservation_form .accommodation_block {
+        margin-right: 15px !important;
+    }
+
+    .pages .reservation_form .form_reservation_block:last-child {
+        flex-direction: row;
+    }
+
+    .pages .reservation_form .form_reservation_number {
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+
+    .pages .reservation_form .input_custom {
+        height: 50px;
+        font-size: 14px;
+    }
+
+    .pages .reservation_form select.input_custom.edit {
+        padding-left: 10px;
+    }
+
+    .pages .reservation_form select {
+        background: transparent url(../images/reservation/icon_select.png) no-repeat right 10px center;
+        background-size: 12px;
+    }
+
+    .pages #reservation_info .reservation_connect_item {
+        max-width: 280px;
+        margin: 0 15px 45px !important;
+    }
+
+    .pages #reservation_info .reservation_connect_item:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    .pages #reservation_info .reservation_connect {
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 576px) {
+
+    /*-----p_reservation-----*/
+    .pages #reservation_info {
+        padding-bottom: 55px;
+    }
+
+    .pages .reservation_form .form_reservation_block.check {
+        flex-direction: column;
+    }
+
+    .pages .reservation_form .form_reservation_check {
+        margin-bottom: 10px;
+    }
+
+    .pages .reservation_form .form_reservation_check:last-child {
+        margin-bottom: 0;
+    }
+}
+
+/*----- p_information -----*/
+@media screen and (max-width: 1290px) {
+    .pages #information_parallax {
+        height: 54.264vw;
+    }
+}
+
+@media screen and (min-width: 1025px) {
+    .pages #tourist_facilities .facilities_list .facilities_image a:hover img {
+        transform: scale(1.1);
+    }
+
+    .pages #tourist_facilities .facilities_list .facilities_image a[href="javascript:void(0);"]:hover img {
+        transform: scale(1);
+    }
+
+    .pages #tourist_facilities .facilities_list .facilities_link a:hover,
+    .pages #information_link .information_link_list li a:hover,
+    .pages #facility_gallery .image_gallery li a:hover {
+        opacity: 0.7;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .pages #information_intro {
+        padding: 60px 0;
+    }
+
+    .pages #information_intro figure {
+        margin-bottom: 35px;
+    }
+
+    .pages #information_intro h3 {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .pages #information_intro .information_intro_txt {
+        margin-bottom: 40px;
+    }
+
+    .pages #tourist_facilities {
+        padding: 45px 0 35px;
+    }
+
+    .pages #tourist_facilities .pages_mainttl {
+        margin-bottom: 25px;
+    }
+
+    .pages #tourist_facilities .tourist_facilities_txt {
+        margin-bottom: 45px;
+        font-size: 16px;
+        line-height: 2.375;
+    }
+
+    .pages #tourist_facilities .facilities_list .facilities_card {
+        width: calc((100% - 40px) / 3);
+        margin: 0 20px 40px 0;
+    }
+
+    .pages #tourist_facilities .facilities_list .facilities_title {
+        font-size: 18px;
+    }
+
+    .pages #tourist_facilities .facilities_list .facilities_txt {
+        font-size: 14px;
+    }
+
+    .pages #tourist_facilities .facilities_list .facilities_link a {
+        font-size: 16px;
+    }
+
+    .pages #information_link {
+        padding: 45px 0 30px;
+    }
+
+    .pages #information_link .pages_mainttl {
+        margin-bottom: 25px;
+    }
+
+    .pages #information_link .information_link_txt {
+        margin-bottom: 45px;
+        font-size: 16px;
+        line-height: 2.375;
+    }
+
+    .pages #information_link .information_link_list li {
+        width: calc((100% - 40px) / 3);
+        height: 70px;
+        margin: 0 20px 30px 0;
+    }
+
+    .pages #information_link .information_link_list li a {
+        padding: 0 35px;
+    }
+
+    .pages #information_link .information_link_list li a::after {
+        right: 10px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .pages #tourist_facilities .facilities_list {
+        width: 100%;
+    }
+
+    .pages #tourist_facilities .facilities_list .facilities_card {
+        width: 100%;
+        padding: 0 3%;
+        margin: 0 0 45px;
+    }
+
+    .pages #tourist_facilities .facilities_list .facilities_image {
+        width: 106%;
+        height: 60vw;
+        max-height: inherit;
+        margin-left: -3%;
+    }
+
+    .pages #information_link .information_link_list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pages #information_link .information_link_list li {
+        width: 100%;
+        max-width: 310px;
+        margin: 0 auto 20px !important;
+    }
+
+    .pages #information_link .information_link_list li:last-child {
+        margin-bottom: 0 !important;
+    }
+}
+
+/*----- p_goods -----*/
+@media screen and (max-width: 1024px) {
+    .pages #goods_info {
+        padding: 45px 0 60px;
+    }
+
+    .pages #goods_info .inner {
+        max-width: 680px;
+    }
+
+    .pages #goods_info .goods_info_ttl {
+        font-size: 16px;
+        line-height: 2.375;
+        margin-bottom: 35px;
+    }
+
+    .pages #goods_info .goods_info_note {
+        margin-bottom: 55px;
+    }
+
+    .pages #goods_info .goods_product_list {
+        margin-bottom: 15px;
+    }
+
+    .pages #goods_info .goods_product_item {
+        width: calc((100% - 40px) / 2);
+        margin: 0 10px 40px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .pages #goods_info .goods_product_list {
+        flex-direction: column;
+        margin-bottom: 55px;
+    }
+
+    .pages #goods_info .goods_product_item {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto 40px;
+    }
+
+    .pages #goods_info .goods_product_item:last-child {
+        margin-bottom: 0;
+    }
+}
+
+/*----- p_about -----*/
+@media screen and (max-width: 1150px) {
+    #about_present .card .inner {
+        top: 50%;
+    }
+}
+
+@media screen and (min-width: 1025px) {
+    .pages #about_attraction .about_attraction_item:hover::before {
+        background-color: rgba(26, 26, 26, 0.7);
+    }
+
+    .pages #about_attraction .about_attraction_item:hover img {
+        transform: scale(1.08);
+    }
+
+    .pages #about_attraction .about_attraction_item:hover .about_attraction_btn a::before {
+        opacity: 1;
+        animation: viewmoremove 2s ease-in-out infinite;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .pages #about_info {
+        padding: 50px 0 30vw;
+    }
+
+    .pages #about_info .about_info_title {
+        font-size: 24px;
+        margin-left: 30px;
+    }
+
+    .pages #about_info .about_info_desc {
+        margin-top: 40px;
+    }
+
+    .pages #about_info .about_info_desc p:not(:last-child) {
+        margin-left: 20px;
+    }
+
+    .pages #about_gallery {
+        padding: 26vw 0 50px;
+    }
+
+    .pages #about_gallery .about_gallery_list::before {
+        background-size: 899px 100%;
+        height: 70px;
+        top: -55px;
+        animation-name: TitleRight-sp;
+    }
+
+    .pages #about_gallery .swiper-slide {
+        margin: 0 6px;
+    }
+
+    .pages #about_gallery .about_gallery_title h4 {
+        font-size: 24px;
+    }
+
+    .pages #about_attraction {
+        padding: 50px 0;
+    }
+
+    .pages #about_attraction .pages_mainttl {
+        margin-bottom: 40px;
+    }
+
+    .pages #about_attraction .about_attraction_item {
+        padding: 20px 3%;
+    }
+
+    .pages #about_attraction .about_attraction_title {
+        font-size: 38px;
+    }
+
+    .pages #about_attraction .about_attraction_txt {
+        font-size: 16px;
+    }
+
+    .pages #about_attraction .about_attraction_btn a {
+        font-size: 16px;
+    }
+
+    .pages #about_attraction .about_attraction_btn a::before {
+        opacity: 1;
+        animation: viewmoremove 2s ease-in-out infinite;
+    }
+
+    .pages #about_movie {
+        padding-bottom: 55px;
+    }
+
+    .pages #about_movie .pages_mainttl {
+        margin-bottom: 40px;
+    }
+
+    .pages #about_movie .about_movie_txt {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .pages #about_movie .about_movie_txt span {
+        font-size: 14px;
+        line-height: 2;
+        display: block;
+    }
+
+    .pages #about_movie .about_movie_play span img {
+        width: 45px;
+    }
+
+    .pages #summary_table {
+        padding: 45px 0 55px;
+    }
+
+    .pages #summary_table .pages_mainttl {
+        margin-bottom: 40px;
+    }
+
+    .pages .tb_block.custom th,
+    .pages .tb_block.custom td {
+        padding: 25px 15px;
+    }
+
+    #about_present .card .about_present_txt p {
+        font-size: 22px;
+        line-height: 2.5;
+        margin-left: 30px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+
+    /*----- CONCEPT -----*/
+    .pages #about_present .ser1 {
+        margin-top: 10vw;
+    }
+
+    .pages #about_present .ser4 {
+        margin-bottom: 0;
+    }
+
+    .pages #about_present .card {
+        height: auto;
+        min-height: 768px;
+        padding: 15.121vw 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .pages #about_info {
+        padding-bottom: 35vw;
+    }
+
+    .pages #about_info .about_info_wrap {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pages #about_info .about_info_title {
+        margin: 0 0 40px;
+    }
+
+    .pages #about_info .about_info_desc {
+        font-weight: 500;
+        line-height: 2.375;
+        text-align: justify;
+        margin-top: 0;
+    }
+
+    .pages #about_info .about_info_desc p:not(:last-child) {
+        margin-left: 15px;
+    }
+
+    .pages #about_present .card .inner {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: translate(0, 0);
+    }
+
+    #about_present .card .about_present_txt p {
+        font-size: 18px;
+        line-height: 2.2;
+        margin-left: 25px;
+    }
+
+    .pages .tb_block.custom th,
+    .pages .tb_block.custom td {
+        font-size: 14px;
+        padding: 12px 10px;
+    }
+
+    .pages .tb_block.custom tr:first-child th::before {
+        display: none;
+    }
+
+    .pages #content table.tb_block tr {
+        margin-bottom: 25px;
+        display: block;
+    }
+
+    .pages #content table.tb_block tr:last-child {
+        margin-bottom: 0;
+    }
+
+    .pages .tb_block.custom th::after {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .pages #about_info .about_info_desc {
+        line-height: 2;
+        font-size: 2.89vw;
+    }
+
+    .pages #about_info .about_info_desc p:not(:last-child) {
+        margin-left: 2.604vw;
+    }
+
+    .pages #about_gallery {
+        padding-top: 30vw;
+    }
+
+    .pages #about_movie .about_movie_txt {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 390px) {
+    .pages #about_info {
+        padding-bottom: 42vw;
+    }
+}
+
+/*----- p_access -----*/
+@media screen and (max-width: 1024px) {
+    .pages #access_map {
+        padding: 50px 0;
+    }
+
+    .pages #access_map .pages_mainttl {
+        margin-bottom: 40px;
+    }
+
+    .pages #access_map .access_map_iframe {
+        margin-bottom: 45px;
+    }
+
+    .pages #access_map .access_map_title {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .pages #access_map .access_map_desc {
+        font-size: 16px;
+    }
+
+    .pages #access_info {
+        padding-bottom: 55px;
+    }
+
+    .pages #access_info .pages_mainttl {
+        margin-bottom: 40px;
+    }
+
+    .pages #access_info .access_info_item {
+        margin-bottom: 50px;
+    }
+
+    .pages #access_info .access_info_title {
+        font-size: 22px;
+        padding-bottom: 15px;
+        margin-bottom: 35px;
+    }
+
+    .pages #access_info .access_info_area_item {
+        margin-bottom: 45px;
+    }
+
+    .pages #access_info .access_info_item:last-child .access_info_area_item {
+        margin-bottom: 45px;
+    }
+
+    .pages #access_info .access_info_area_tlt {
+        font-size: 18px;
+        margin-bottom: 25px;
+    }
+
+    .pages #access_info .access_info_area_desc {
+        margin-top: 30px;
+    }
+
+    .pages #access_info .access_info_box {
+        padding: 45px 3%;
+        margin-top: 40px;
+    }
+
+    .pages #access_info .access_info_box .access_info_box_title {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .pages #access_info .access_info_box .access_info_box_desc {
+        font-size: 14px;
+    }
+
+    .pages #access_info .access_info_btn {
+        margin-top: 15px;
+    }
+
+    .pages #access_info .access_info_btn_item a {
+        font-size: 15px;
+    }
+
+    .pages .access_about {
+        padding-bottom: 55px;
+    }
+
+    .pages .access_about .access_about_group {
+        padding: 40px 3% 45px;
+    }
+
+    .pages .access_about .access_about_txt {
+        margin-bottom: 45px;
+    }
+
+    .pages .access_about .access_about_tel a {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .pages #access_map .access_map_iframe {
+        height: 299px;
+    }
+
+    .pages #access_info .access_info_box {
+        flex-direction: column;
+        padding: 45px 3% 40px;
+    }
+
+    .pages #access_info .access_info_box .access_info_box_img {
+        width: 100%;
+        margin: 0 auto 35px;
+    }
+
+    .pages #access_info .access_info_box .access_info_box_block {
+        max-width: 100%;
+    }
+
+    .pages #access_info .access_info_box .access_info_box_title {
+        text-align: center;
+    }
+}
+
+/*----- p_room -----*/
+@media screen and (max-width: 1500px) {
+    .pages #room_about .room_about_note {
+        right: 3.3vw;
+        top: 50%;
+    }
+
+    .pages #room_about .room_about_note span {
+        font-size: 10vw;
+    }
+
+    .pages #room_about::after {
+        left: -2.667vw;
+    }
+
+    .pages #room_book .room_each_block {
+        padding: 5.933vw 5.6vw 35px 2.8vw;
+    }
+
+    .pages #room_book .room_book_item {
+        height: 320px;
+    }
+
+    .pages #room_book .room_each_right_title {
+        font-size: 6.667vw;
+    }
+
+    .pages #room_book .room_each_right_title span {
+        font-size: 1.467vw;
+        margin: 3vw 0.933vw 0 0;
+    }
+
+    .pages .room_photo .room_photo_title {
+        font-size: 6vw;
+    }
+}
+
+@media screen and (min-width: 1025px) {
+    .pages #room_book .room_book_item a:hover .room_book_bg img {
+        transform: scale(1.1) translateZ(0);
+    }
+
+    .pages #room_book .room_each_item:hover .room_each_right_title {
+        opacity: 0;
+    }
+
+    .pages #room_book .room_each_item:hover .room_each_img::before {
+        opacity: 1;
+    }
+
+    .pages #room_book .room_each_item:hover .room_each_img figure img {
+        transform: scale(1.1) translateZ(0);
+    }
+
+    .pages #room_book .room_each_item:hover .room_each_left_title,
+    .pages #room_book .room_each_item:hover .room_each_kind,
+    .pages #room_book .room_each_item:hover .room_each_left_btn {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .pages #room_about {
+        padding: 55px 0 9.766vw;
+    }
+
+    .pages #room_about .room_about_title {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .pages #room_about::after {
+        bottom: -4.883vw;
+        width: 64.453vw;
+        height: 27.734vw;
+    }
+
+    .pages #room_about .room_about_note {
+        right: 5vw;
+    }
+
+    .pages #room_book {
+        padding: 45px 0 55px;
+    }
+
+    .pages #room_book .pages_mainttl {
+        margin-bottom: 40px;
+    }
+
+    .pages #room_book .room_book_item {
+        height: 260px;
+    }
+
+    .pages #room_book .room_book_name {
+        font-size: 20px;
+    }
+
+    .pages #room_book .room_each_left_block {
+        margin-bottom: 0;
+    }
+
+    .pages #room_book .room_each_left_block .room_each_mask:first-child {
+        margin-bottom: 20px;
+    }
+
+    .pages #room_book .room_each_left_title {
+        font-size: 28px;
+    }
+
+    .pages #room_book .room_each_left_title span {
+        font-size: 13px;
+    }
+
+    .pages #room_book .room_each_kind {
+        font-size: 14px;
+    }
+
+    .pages #room_book .room_each_left_btn a {
+        font-size: 16px;
+    }
+
+    .pages #room_book .room_each_item.room_active .room_each_left_title,
+    .pages #room_book .room_each_item.room_active .room_each_kind,
+    .pages #room_book .room_each_item.room_active .room_each_left_btn {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .pages #room_information {
+        padding: 45px 0 55px;
+    }
+
+    .pages #room_information .pages_mainttl {
+        margin-bottom: 40px;
+    }
+
+    .pages #room_book .room_each_img::before {
+        opacity: 1;
+        background-color: rgba(26, 26, 26, 0.6);
+    }
+
+    .pages #room_book .room_book_line {
+        margin: 60px auto;
+    }
+
+    .pages .room_photo {
+        padding: 55px 0;
+    }
+
+    .pages #room_detail {
+        padding-bottom: 55px;
+    }
+
+    .pages #room_detail .room_detail_block {
+        margin-bottom: 45px;
+    }
+
+    .pages .room_photo .room_photo_title {
+        font-size: 28px;
+    }
+
+    .pages #room_detail .room_detail_title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .pages #room_detail .room_detail_title span {
+        font-size: 14px;
+        margin-top: 14px;
+    }
+
+    .pages #room_detail .room_detail_txt {
+        font-size: 18px;
+    }
+
+    .pages #room_detail .room_detail_content {
+        margin-bottom: 50px;
+    }
+
+    .pages #room_detail .room_detail_item {
+        margin-bottom: 45px;
+    }
+
+    .pages #room_detail .room_detail_item figure {
+        line-height: 0;
+        margin-bottom: 30px;
+    }
+
+    .pages #room_detail .room_detail_desc p {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .pages #room_detail .btn_primary a {
+        font-size: 16px;
+    }
+
+    .pages #room_detail .btn_primary {
+        height: 80px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .pages #room_about .room_about_note {
+        right: 50%;
+        transform: translate(50%, -50%);
+    }
+
+    .pages #room_about .room_about_note span {
+        font-size: 13vmin;
+    }
+
+    .pages #room_book .room_book_item {
+        width: 100%;
+    }
+
+    .pages #room_book .room_each_item {
+        height: 300px;
+    }
+
+    .pages #room_book .room_each_block {
+        padding: 45px 3%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .pages #room_book .room_each_img figure {
+        width: 90%;
+    }
+
+    .pages #room_book .room_each_right {
+        display: none;
+    }
+
+    .pages #room_book .room_each_left {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .pages #room_book .room_each_left_block {
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+
+    .pages #room_book .room_each_left_block .room_each_mask:first-child {
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .pages #room_book .room_each_left_title {
+        display: inline-block;
+    }
+
+    .pages #room_book .room_each_left_title span {
+        display: block;
+        margin-top: 15px;
+    }
+
+    .pages #room_book .room_each_kind {
+        text-align: right;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .pages #room_about .room_about_title {
+        text-align: center;
+    }
+
+    .pages .room_photo_img {
+        height: 320px;
+    }
+}
+
+/*----- hotspring -----*/
+@media screen and (max-width: 1500px) {
+    .pages .p_hotspring .hotspring_box_cover {
+        right: 16.867vw;
+    }
+
+    .pages .p_hotspring .hotspring_box_item:nth-child(even) .hotspring_box_cover {
+        left: 16.867vw;
+    }
+}
+
+@media screen and (min-width: 1025px) {
+    .pages .p_hotspring .hotspring_btn a:hover {
+        opacity: 0.7;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .pages .p_hotspring #hotspring_heading {
+        padding-top: 50px;
+    }
+
+    .pages .p_hotspring .hotspring_title {
+        font-size: 22px;
+    }
+
+    .pages .p_hotspring #hotspring_info {
+        padding: 80px 0 60px;
+    }
+
+    .pages .p_hotspring .hotspring_info_title {
+        font-size: 26px;
+        margin-bottom: 40px;
+    }
+
+    .pages .p_hotspring .hotspring_info_item {
+        align-items: flex-start;
+        margin-bottom: 50px;
+    }
+
+    .pages .p_hotspring .hotspring_info_img {
+        width: 50vw;
+        height: 33.333vw;
+    }
+
+    .pages .p_hotspring .hotspring_info_desc p {
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+    .pages .p_hotspring #hotspring_intro {
+        padding: 45px 0 55px;
+        z-index: 2;
+    }
+
+    .pages .p_hotspring .hotspring_intro_title {
+        font-size: 24px;
+        margin-bottom: 35px;
+    }
+
+    .pages .p_hotspring .hotspring_intro_txt {
+        max-width: 680px;
+    }
+
+    .pages .p_hotspring .hotspring_intro_txt p {
+        font-size: 14px;
+        font-weight: 500;
+        margin-bottom: 15px;
+    }
+
+    .pages .p_hotspring #hotspring_service {
+        padding: 60px 0 60px;
+    }
+
+    .pages .p_hotspring .hotspring_service_block {
+        margin-bottom: 50px;
+    }
+
+    .pages .p_hotspring .hotspring_service_tile {
+        font-size: 24px;
+        margin-bottom: 35px;
+    }
+
+    .pages .p_hotspring .hotspring_box_content {
+        margin-top: 40px;
+    }
+
+    .pages .p_hotspring .hotspring_box_title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .pages .p_hotspring .hotspring_box_title span {
+        font-size: 14px;
+    }
+
+    .pages .p_hotspring .hotspring_box_desc {
+        margin-bottom: 40px;
+    }
+
+    .pages .p_hotspring .hotspring_box_img {
+        margin-top: 128px;
+    }
+
+    .pages .p_hotspring .hotspring_btn {
+        height: 65px;
+        margin-top: 55px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .pages .p_hotspring .hotspring_info_item,
+    .pages .p_hotspring .hotspring_info_item:nth-child(even) {
+        flex-direction: column;
+    }
+
+    .pages .p_hotspring .hotspring_info_img {
+        width: 100%;
+        height: 62.013vw;
+        margin: 0 auto 30px !important;
+    }
+
+    .pages .p_hotspring .hotspring_box_item {
+        padding: 50px 0;
+        flex-direction: column;
+        margin-bottom: 50px;
+    }
+
+    .pages .p_hotspring .hotspring_info_desc {
+        max-width: 100%;
+    }
+
+    .pages .p_hotspring .hotspring_box_cover {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100vw;
+        height: 100%;
+        max-height: 100%;
+    }
+
+    .pages .p_hotspring .hotspring_box_content {
+        max-width: 100%;
+        margin: 0 0 55px;
+    }
+
+    .pages .p_hotspring .hotspring_box_content .btn_primary {
+        margin: 0 auto;
+    }
+
+    .pages .p_hotspring .hotspring_box_img {
+        width: 93.985vw;
+        height: 60.15vw;
+        margin: 0 auto;
+    }
+
+    .pages .p_hotspring .hotspring_box_item:nth-child(even) .hotspring_box_cover {
+        left: 50%;
+    }
+}
+
+/*----- p_plan -----*/
+@media screen and (max-width: 1024px) {
+    .pages .p_plan #plan_info {
+        padding: 45px 0 50px;
+    }
+
+    .pages .p_plan .plan_info_tlt {
+        margin-bottom: 45px;
+    }
+
+    .pages .p_plan .plan_list {
+        margin-bottom: 50px;
+    }
+
+    .pages .p_plan .plan_item {
+        margin-bottom: 55px;
+    }
+
+    .pages .p_plan .plan_title {
+        font-size: 18px;
+        padding-bottom: 15px;
+        margin-bottom: 40px;
+    }
+
+    .pages .p_plan .plan_desc {
+        margin-bottom: 40px;
+    }
+
+    .pages .p_plan .plan_desc p {
+        font-size: 14px;
+    }
+
+    .pages .p_plan .plan_list_txt {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .pages .p_plan .plan_block {
+        display: block;
+    }
+
+    .pages .p_plan .plan_img {
+        width: 100%;
+        margin: 0 auto 35px;
+    }
+
+    .pages .p_plan .plan_content {
+        max-width: 100%;
+    }
+
+    .pages .p_plan .plan_content .btn_primary {
+        margin: 0 auto;
+    }
+}
+
+/*----- p_dishe -----*/
+@media screen and (max-width: 1500px) {
+    .pages .p_dishe .dishe_about_wrap:last-child {
+        margin-top: -2.4vw;
+    }
+
+    .pages .p_dishe .dishe_about_txt.first {
+        margin-bottom: 10vw;
+    }
+
+    .pages .p_dishe .dishe_about_wrap .img_first {
+        bottom: 16.667vw;
+        left: 10vw;
+    }
+
+    .pages .p_dishe .dishe_about_wrap .img_second {
+        margin-right: 4.667vw;
+    }
+
+    .pages .p_dishe .dishe_about_wrap .img_third {
+        margin-bottom: 8.533vw;
+    }
+
+    .pages .p_dishe .dishe_about_wrap .img_fourth {
+        top: 17.4vw;
+        right: 11.333vw;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .pages .p_dishe .dishe_gallery_img li {
+        width: calc(100% / 3);
+        height: 20.593vw;
+    }
+}
+
+@media screen and (min-width: 1025px) {
+    .pages .p_dishe .dishe_gallery_img li a:hover img {
+        transform: scale(1.08) translateZ(0);
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .pages .p_dishe #dishe_about {
+        padding: 50px 0 70px;
+    }
+
+    .pages .p_dishe .dishe_about_title {
+        font-size: 22px;
+        margin-bottom: 60px;
+    }
+
+    .pages .p_dishe .dishe_about_wrap .img_first {
+        left: 8vw;
+    }
+
+    .pages .p_dishe .dishe_about_wrap .img_third {
+        margin-bottom: 0;
+    }
+
+    .pages .p_dishe .dishe_about_txt p {
+        font-size: 16px;
+    }
+
+    .pages .p_dishe #dishe_features .dishe_features_title {
+        font-size: 24px;
+        margin-bottom: 35px;
+    }
+
+    .pages .p_dishe #dishe_features .dishe_features_txt {
+        font-size: 16px;
+    }
+
+    .pages .p_dishe #popular_plans {
+        padding: 60px 0;
+    }
+
+    .pages .p_dishe .pages_mainttl {
+        margin-bottom: 25px;
+    }
+
+    .pages .p_dishe .popular_plans_desc {
+        margin-bottom: 65px;
+    }
+
+    .pages .p_dishe .popular_plans_list {
+        margin-bottom: 80px;
+    }
+
+    .pages .p_dishe .popular_plans_item {
+        margin-bottom: 60px;
+        align-items: flex-start;
+    }
+
+    .pages .p_dishe .popular_plans_title {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .pages .p_dishe .popular_plans_txt {
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .pages .p_dishe #dishe_gallery {
+        padding-bottom: 55px;
+    }
+
+    .pages .p_dishe #dishe_gallery .pages_mainttl {
+        margin-bottom: 40px;
+    }
+
+    .pages#dishe .vbox-child {
+        height: 60.484vw;
+    }
+
+    .pages#dishe .vbox-next {
+        right: 2vw;
+    }
+
+    .pages#dishe .vbox-prev {
+        left: 2vw;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .pages .p_dishe .dishe_about_wrap:last-child {
+        margin-top: 6vw;
+    }
+
+    .pages .p_dishe .dishe_about_wrap:nth-of-type(1) {
+        max-width: 550px;
+        width: 85.938vw;
+    }
+
+    .pages .p_dishe .dishe_about_txt.first {
+        margin-bottom: 42vw;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .pages .p_dishe .dishe_about_wrap .img_first {
+        left: 0;
+        bottom: 6vw;
+        width: 46.25vw;
+        max-width: 296px;
+    }
+
+    .pages .p_dishe .dishe_about_wrap .img_second {
+        margin-right: 0;
+        width: 44.063vw;
+        max-width: 282px;
+    }
+
+    .pages .p_dishe .dishe_about_wrap .img_third {
+        width: 54.375vw;
+        max-width: 348px;
+    }
+
+    .pages .p_dishe .dishe_about_wrap .img_fourth {
+        width: 38.438vw;
+        max-width: 246px;
+        right: 3vw;
+    }
+
+    .pages .p_dishe #dishe_features {
+        height: 100%;
+        padding: 50px 0 40px;
+    }
+
+    .pages .p_dishe #dishe_features::before {
+        background-position: left;
+    }
+
+    .pages .p_dishe #dishe_features .dishe_features_frame {
+        max-width: 100%;
+    }
+
+    .pages .p_dishe #dishe_features .dishe_features_title {
+        text-align: center;
+    }
+
+    .pages .p_dishe .popular_plans_item {
+        flex-direction: column-reverse !important;
+    }
+
+    .pages .p_dishe .popular_plans_title {
+        text-align: center;
+    }
+
+    .pages .p_dishe .popular_plans_img {
+        width: 100%;
+        height: 100%;
+        margin: 0 auto !important;
+    }
+
+    .pages .p_dishe .popular_plans_block {
+        max-width: 100%;
+        margin-bottom: 45px;
+    }
+
+    .pages .p_dishe #popular_plans .btn_primary {
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .pages .p_dishe .dishe_about_txt {
+        width: 80%;
+    }
+}
+
+@media screen and (max-width: 490px) {
+    .pages .p_dishe .dishe_about_txt p {
+        line-height: 2.5;
+    }
+}
+
+/*----- p_404 -----*/
+@media screen and (max-width: 1500px) {
+    .pages #not_found .not_found_ttl {
+        margin-bottom: 3.467vw;
+    }
+
+    .pages #not_found .not_found_txt {
+        margin-bottom: 5.333vw;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .pages #not_found {
+        padding: 250px 0;
+    }
+
+    .pages #not_found .not_found_ttl {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .pages #not_found .not_found_txt {
+        font-size: 16px;
+        margin-bottom: 35px;
+    }
+}

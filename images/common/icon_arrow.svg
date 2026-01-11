@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30.854 16.8107">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <g id="_ヘッダー" data-name="ヘッダー">
+    <g>
+      <line class="cls-1" y1="8.4053" x2="30" y2="8.4053"/>
+      <polyline class="cls-1" points="18.9231 .4053 30 8.4053 18.9231 16.4053"/>
+    </g>
+  </g>
+</svg>
